@@ -35,7 +35,7 @@
     "@salto-io/logging": "0.5.2",
     "@salto-io/lowerdash": "0.5.2",
     "axios": "^1.7.2",
-    "fast-xml-parser": "^4.4.0",
+    "fast-xml-parser": "^5.3.6",
     "lodash": "^4.17.21",
     "uuid": "^10.0.0"
   },
